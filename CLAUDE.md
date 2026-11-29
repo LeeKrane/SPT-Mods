@@ -8,7 +8,7 @@ SPT plugin path: `~/Games/spt/drive_c/SPT/BepInEx/plugins`
 
 Server mods (own `Directory.Build.props`, net10) are named with a `4Server` suffix (e.g. `FleaOfferGuard4Server`) and run on taragarmr, not locally. Deploy with `scripts/deploy-server-mod.sh <Name>` (keeps the remote `config.json`). Restart with `scripts/restart-all.sh` only when explicitly told to.
 
-Both Fika headless clients on taragarmr host the main server's raids. `restart-main.sh` restarts the server and the headless clients targeting it (`~/spt-headless*/.server`); `restart-all.sh` restarts only enabled units; `stop-*.sh` scripts mirror the restart ones.
+Both Fika headless clients on taragarmr host the main server's raids. `restart-main.sh` restarts the server and the headless clients targeting it (`~/spt-headless*/.server`); `restart-all.sh` restarts only enabled units; `stop-*.sh` scripts mirror the restart ones; `stop-and-disable-all.sh` and `enable-all.sh` disable/enable the units and, via sudo (password prompt), stop/start wg1 only when its state differs.
 
 NEVER restart anything yourself (server, headless clients, services, game). Only restart when the user explicitly tells you to.
 
